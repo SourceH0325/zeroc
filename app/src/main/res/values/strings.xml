@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">zeroc</string>
+    <string name="accessibility_service_label">zeroc 손 제스처 제어</string>
+    <string name="accessibility_service_description">전면 카메라의 온디바이스 손 제스처를 감지하여 화면 위/아래 스와이프(유튜브 쇼츠 다음/이전 영상)를 실행합니다. 네트워크 및 저장소 접근 없이 기기 내부에서만 동작합니다.</string>
+</resources>
